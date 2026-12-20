@@ -1,0 +1,11 @@
+[project]
+name = "bd-finance-mcp"
+version = "0.1.0"
+description = "Bangladesh stock exchanges and currency rates as an MCP server"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=4.0.3",
+    "httpx>=0.28.1",
+    "truststore>=0.10.4",
+]
